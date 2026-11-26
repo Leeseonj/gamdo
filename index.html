@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>홈페이지 디자인 진단 · 사전 예약</title>
+<meta name="description" content="홈페이지 주소를 넣으면 디자이너의 기준으로 디자인 점수를 매기고, 이유와 먼저 고칠 곳을 알려 드립니다. 아직 만드는 중이며 메일 주소를 남기면 열릴 때 알려 드립니다.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#get">본문으로 건너뛰기</a>
+
+<header class="screen" id="top">
+  <div class="rule" aria-hidden="true"></div>
+  <!-- the name itself comes from --name in assets/site.css -->
+  <h1 class="name"><span class="vh">홈페이지 디자인 진단, 사전 예약</span></h1>
+  <nav class="nav row g" aria-label="주 메뉴">
+    <span class="mark"></span>
+    <a class="lk" href="#get" style="grid-column:2">받으시는 것</a>
+    <a class="lk hide-s" href="#look" style="grid-column:5">보는 것</a>
+    <a class="lk" href="#case" style="grid-column:6">예시</a>
+    <a class="lk hide-s" href="#made" style="grid-column:7">만든 화면</a>
+    <a class="lk" href="#reserve" style="grid-column:8">사전 예약</a>
+  </nav>
+  <figure class="hero-ph">
+    <img src="assets/hero.jpg" width="1400" height="1738" alt="돌 턱 위에 놓인 인쇄물 한 장. 예약 서비스 사이트의 첫 화면이 찍혀 있고 옆에 연필과 연필밥이 있다">
+    <figcaption class="tag num">감도&nbsp;<span class="sc"></span></figcaption>
+  </figure>
+  <div class="scale num"><ul aria-label="점수 눈금"><li><span>1.0</span>감도 높다</li><li><span>2.0</span>평범하다</li><li><span>3.0</span>별로다</li></ul><span class="at" aria-hidden="true"></span></div>
+  <p class="scale-cap soft num">1.0 감도 높다 · 2.0 평범하다 · 3.0 별로다</p>
+  <div class="aside"><a class="lk" href="#case">예시 보기 ↓</a></div>
+  <div class="say">
+    <p class="big" style="--i:1">홈페이지 주소를 넣으면<br>디자이너의 기준으로<br>점수를 매깁니다.</p>
+    <p class="body" style="--i:2">지금 디자인이 어느 수준인지, 어디부터 고치면 되는지 알려 드립니다. 원하면 고친 시안과 제작까지 맡길 수 있습니다.</p>
+    <p class="body" style="--i:2">아직 만드는 중입니다. 메일 주소를 남기시면 열릴 때 알려 드리고 더 낮은 값으로 해 드립니다.</p>
+    <form class="res" action="javascript:void(0)" novalidate style="--i:3">
+      <label for="mail-top">메일 주소</label>
+      <div class="f"><input id="mail-top" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="st-top"><button class="btn" type="submit">사전 예약 <i aria-hidden="true">→</i></button></div>
+      <p class="st soft" id="st-top" role="status"><noscript>스크립트가 꺼져 있어 지금은 받을 수 없습니다.</noscript></p>
+    </form>
+  </div>
+  <p class="foot m" style="left:12.5vw; --i:4">아직 열지 않은 서비스입니다</p>
+  <p class="foot r" style="left:62.5vw; --i:4"><a class="lk" href="en/index.html" lang="en" hreflang="en">English</a></p>
+</header>
+
+<main>
+<div class="rule" aria-hidden="true"></div>
+
+<section class="sec get" id="get">
+  <header class="row g"><h2>받으시는 것</h2></header>
+  <div class="g c">
+    <figure class="ph in"><img src="assets/marks.jpg" width="1400" height="1738" loading="lazy" alt="책상 위에 놓인 인쇄물 한 장. 위에는 고치기 전 화면, 아래에는 고친 화면이 찍혀 있고 두 제목에 연필로 친 동그라미가 화살표로 이어진다"></figure>
+    <dl class="list in" style="--i:1">
+      <div><dt>디자인 점수</dt><dd>감도 높다, 평범하다, 별로다 사이 어디쯤인지 알려 드립니다.</dd></div>
+      <div><dt>그렇게 본 이유</dt><dd>화면의 어느 부분 때문인지 짚습니다.</dd></div>
+      <div><dt>먼저 고칠 곳</dt><dd>손대면 인상이 가장 크게 바뀌는 곳부터 적어 드립니다.</dd></div>
+      <div><dt>고친 시안과 제작</dt><dd>진단한 대로 첫 화면을 다시 그립니다. 맡기시면 실제 페이지로 만듭니다.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec look" id="look">
+  <header class="row g"><h2>무엇을 보나</h2></header>
+  <div class="g c">
+    <div class="txt">
+      <dl class="list in">
+        <div><dt>화면 설계</dt><dd>눈이 어디로 먼저 가는지, 여백과 균형, 글꼴, 모서리와 색의 규칙을 봅니다.</dd></div>
+        <div><dt>사진과 그림</dt><dd>메인 이미지 자체가 좋은지 봅니다.</dd></div>
+        <div><dt>그림과 내용</dt><dd>제목과 그림이 같은 이야기를 하는지 봅니다.</dd></div>
+      </dl>
+      <p class="body note in" style="--i:1">속도, 검색 노출, 접근성은 무료 도구가 잘 잡아 줍니다. 이 진단은 사람이 화면을 처음 봤을 때 받는 인상을 다룹니다.</p>
+    </div>
+    <figure class="shot in" style="--i:2">
+      <img src="assets/s-kankan.jpg" width="1440" height="900" loading="lazy" alt="예약 서비스 칸칸의 첫 화면. 화면 전체, 오른쪽 그림, 제목과 그림 사이에 표시가 그려져 있다">
+      <span class="bx b1" style="--i:0" aria-hidden="true"><b>화면 설계</b></span>
+      <span class="bx b2" style="--i:1" aria-hidden="true"><b>사진과 그림</b></span>
+      <span class="bx b3" style="--i:2" aria-hidden="true"><b>그림과 내용</b></span>
+    </figure>
+  </div>
+</section>
+
+<section class="sec basis" id="basis">
+  <header class="row g"><h2>기준</h2></header>
+  <figure class="ph in"><img src="assets/stack.jpg" width="2400" height="1018" loading="lazy" alt="창가 책상 위에 쌓인 수백 장의 종이 더미. 맨 위에 연필이 놓여 있다"></figure>
+  <div class="g c">
+    <p class="big in" style="--i:1">디자이너가 웹사이트 화면 수백 장을 <br>직접 보고 점수를 매겼습니다. <br>기준은 거기서 뽑았습니다.</p>
+    <p class="body in" style="--i:2">그 기준으로 AI가 먼저 화면을 읽고 디자이너가 화면과 대조해 확인합니다. 여러 사람이 투표한 점수가 아니라 디자이너 한 사람의 눈입니다.</p>
+  </div>
+</section>
+
+<section class="sec case" id="case">
+  <header class="row g"><h2>진단 예시</h2></header>
+  <div class="g"><p class="big in">직접 만든 견적서 도구 사이트의 첫 화면입니다. <br>처음 만든 화면을 진단한 대로 고쳤습니다.</p></div>
+  <div class="g pair">
+    <figure class="stage before in" style="--i:1"><figcaption class="lab"><b>고치기 전</b><span>처음 만든 화면 · 감도 2.0</span></figcaption><img src="assets/s-before.jpg" width="1440" height="900" loading="lazy" alt="고치기 전 화면. 굵고 큰 제목이 메뉴 바로 아래에서 시작하고 절반 이상이 회색 바탕의 입력 칸이다"></figure>
+    <figure class="stage after in" style="--i:2"><figcaption class="lab"><b>고친 뒤</b><span>진단한 대로 고친 화면 · 감도 1.5</span></figcaption><img src="assets/s-maegim.jpg" width="1440" height="900" loading="lazy" alt="고친 뒤 화면. 줄인 제목이 가운데에 있고 오른쪽에 종이 더미와 도장, 인주가 놓여 있다"></figure>
+    <div class="t t1 in" style="--i:2"><p class="body">제목이 화면을 채울 만큼 크고 굵은데 그 크기를 받쳐 줄 그림이나 여백이 없습니다. 메뉴 바로 아래에서 제목이 시작하고 첫 화면의 절반 이상이 입력 칸입니다. 무늬 없는 회색 바탕에 흰 상자뿐이라 무엇을 하는 곳인지 글을 읽어야 압니다.</p></div>
+    <div class="t t2 in" style="--i:3"><p class="body">제목을 줄여 가운데에 놓고 둘레를 비웠습니다. 종이 더미와 도장, 인주를 보면 견적서라는 것부터 압니다. 도구는 그 아래로 윗부분만 보입니다.</p></div>
+  </div>
+</section>
+
+<section class="sec made" id="made">
+  <header class="row g"><h2>같은 기준으로 만든 화면</h2></header>
+  <div class="g set">
+    <p class="big in">시안과 제작을 맡기시면 <br>이 기준으로 만듭니다.</p>
+    <figure class="m1 in"><img src="assets/s-ongeuru.jpg" width="1440" height="900" loading="lazy" alt="온그루 목공소의 첫 화면. 어두운 방에 놓인 원목 식탁 상판"><figcaption><b>온그루 목공소</b><span class="soft">원목 가구 공방</span></figcaption></figure>
+    <figure class="m2 in" style="--i:1"><img src="assets/s-tongin.jpg" width="1440" height="900" loading="lazy" alt="TONGIN의 첫 화면. 위에서 잘린 큰 이름과 차 포장 사진"><figcaption><b>TONGIN</b><span class="soft">디자인 스튜디오</span></figcaption></figure>
+    <figure class="m3 in"><img src="assets/s-kankan.jpg" width="1440" height="900" loading="lazy" alt="칸칸의 첫 화면. 파란 칸이 놓인 판 그림"><figcaption><b>칸칸</b><span class="soft">가게 예약 도구</span></figcaption></figure>
+    <figure class="m4 in" style="--i:1"><img src="assets/s-seogyo.jpg" width="1440" height="900" loading="lazy" alt="SEOGYO의 첫 화면. 작업대 위의 종이와 쇠자, 아래에 큰 이름"><figcaption><b>SEOGYO</b><span class="soft">디자인 스튜디오</span></figcaption></figure>
+    <figure class="m5 in"><img src="assets/s-wonseo.jpg" width="1440" height="900" loading="lazy" alt="WONSEO의 첫 화면. 콘크리트 벽에 걸린 포스터 석 장"><figcaption><b>WONSEO</b><span class="soft">디자인 스튜디오</span></figcaption></figure>
+    <figure class="m6 in" style="--i:1"><img src="assets/s-maegim.jpg" width="1440" height="900" loading="lazy" alt="매김의 첫 화면. 가운데 제목과 종이 더미, 도장"><figcaption><b>매김</b><span class="soft">견적서 도구</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="sec rsv" id="reserve">
+  <header class="row g"><h2>사전 예약</h2></header>
+  <div class="g c">
+    <figure class="ph in"><img src="assets/pencil.jpg" width="1200" height="1510" loading="lazy" alt="돌 턱에 놓인 흰 종이 묶음 모서리와 깎은 연필 끝, 연필밥"></figure>
+    <div class="txt">
+      <p class="big in" style="--i:1">메일 주소만 받습니다.<br>알림은 한 번만 드립니다.</p>
+      <form class="res in" action="javascript:void(0)" novalidate style="--i:2">
+        <label for="mail-end">메일 주소</label>
+        <div class="f"><input id="mail-end" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="st-end"><button class="btn" type="submit">사전 예약 <i aria-hidden="true">→</i></button></div>
+        <p class="st soft" id="st-end" role="status"><noscript>스크립트가 꺼져 있어 지금은 받을 수 없습니다.</noscript></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="end">
+  <div class="row" aria-hidden="true"></div>
+  <div class="cols g">
+    <p class="in" style="grid-column:1"><b class="mark" style="padding:0"></b></p>
+    <p class="in wide" style="grid-column:2/5; --i:1">아직 열지 않은 서비스입니다<br><span class="soft">모두 자체 제작 견본이며 실제 업체가 아닙니다</span></p>
+    <ul class="in" style="grid-column:5; --i:2"><li><a class="lk" href="#get">받으시는 것</a></li><li><a class="lk" href="#look">보는 것</a></li><li><a class="lk" href="#case">예시</a></li></ul>
+    <ul class="in" style="grid-column:6; --i:2"><li><a class="lk" href="#made">만든 화면</a></li><li><a class="lk" href="#reserve">사전 예약</a></li><li><a class="lk" href="#top">맨 위로 ↑</a></li></ul>
+    <p class="in" style="grid-column:7/9; --i:3"><a class="lk" href="en/index.html" lang="en" hreflang="en">English</a></p>
+  </div>
+  <p class="name" aria-hidden="true"></p>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
