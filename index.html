@@ -35,10 +35,10 @@
   <div class="aside"><a class="lk" href="#case">예시 보기 ↓</a></div>
   <div class="say">
     <p class="big" style="--i:1">홈페이지 주소를 넣으면<br>디자이너의 기준으로<br>점수를 매깁니다.</p>
-    <p class="body" style="--i:2">지금 디자인이 어느 수준인지, 어디부터 고치면 되는지 알려 드립니다. 원하면 고친 시안과 제작까지 맡길 수 있습니다.</p>
+    <p class="body" style="--i:2">지금 디자인이 어느 수준인지, 어디부터 고치면 되는지 알려 드립니다. 원하면 고친 첫 화면을 코드로 받을 수 있습니다.</p>
     <p class="body" style="--i:2">아직 만드는 중입니다. 메일 주소를 남기시면 열릴 때 알려 드리고 더 낮은 값으로 해 드립니다.</p>
     <form class="res" action="javascript:void(0)" novalidate style="--i:3">
-      <label for="mail-top">메일 주소</label>
+      <label for="url-top">홈페이지 주소 <span class="soft">(선택)</span></label><input class="url" id="url-top" name="url" type="text" inputmode="url" autocomplete="url" placeholder="https://" aria-describedby="hint-top"><p class="hint soft" id="hint-top">넣으시면 첫 화면을 보고 한 줄 평을 메일로 보내 드립니다.</p><label for="mail-top">메일 주소</label>
       <div class="f"><input id="mail-top" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="st-top"><button class="btn" type="submit">사전 예약 <i aria-hidden="true">→</i></button></div>
       <p class="st soft" id="st-top" role="status"><noscript>스크립트가 꺼져 있어 지금은 받을 수 없습니다.</noscript></p>
     </form>
@@ -58,7 +58,7 @@
       <div><dt>디자인 점수</dt><dd>감도 높다, 평범하다, 별로다 사이 어디쯤인지 알려 드립니다.</dd></div>
       <div><dt>그렇게 본 이유</dt><dd>화면의 어느 부분 때문인지 짚습니다.</dd></div>
       <div><dt>먼저 고칠 곳</dt><dd>손대면 인상이 가장 크게 바뀌는 곳부터 적어 드립니다.</dd></div>
-      <div><dt>고친 시안과 제작</dt><dd>진단한 대로 첫 화면을 다시 그립니다. 맡기시면 실제 페이지로 만듭니다.</dd></div>
+      <div><dt>고친 첫 화면</dt><dd>진단한 대로 첫 화면을 다시 그리고, 바로 열리는 코드로 드립니다.</dd></div>
     </dl>
   </div>
 </section>
@@ -106,7 +106,7 @@
 <section class="sec made" id="made">
   <header class="row g"><h2>같은 기준으로 만든 화면</h2></header>
   <div class="g set">
-    <p class="big in">시안과 제작을 맡기시면 <br>이 기준으로 만듭니다.</p>
+    <p class="big in">고친 화면을 맡기시면 <br>이 기준으로 만듭니다.</p>
     <figure class="m1 in"><img src="assets/s-ongeuru.jpg" width="1440" height="900" loading="lazy" alt="온그루 목공소의 첫 화면. 어두운 방에 놓인 원목 식탁 상판"><figcaption><b>온그루 목공소</b><span class="soft">원목 가구 공방</span></figcaption></figure>
     <figure class="m2 in" style="--i:1"><img src="assets/s-tongin.jpg" width="1440" height="900" loading="lazy" alt="TONGIN의 첫 화면. 위에서 잘린 큰 이름과 차 포장 사진"><figcaption><b>TONGIN</b><span class="soft">디자인 스튜디오</span></figcaption></figure>
     <figure class="m3 in"><img src="assets/s-kankan.jpg" width="1440" height="900" loading="lazy" alt="칸칸의 첫 화면. 파란 칸이 놓인 판 그림"><figcaption><b>칸칸</b><span class="soft">가게 예약 도구</span></figcaption></figure>
@@ -121,9 +121,9 @@
   <div class="g c">
     <figure class="ph in"><img src="assets/pencil.jpg" width="1200" height="1510" loading="lazy" alt="돌 턱에 놓인 흰 종이 묶음 모서리와 깎은 연필 끝, 연필밥"></figure>
     <div class="txt">
-      <p class="big in" style="--i:1">메일 주소만 받습니다.<br>알림은 한 번만 드립니다.</p>
+      <p class="big in" style="--i:1">메일 주소와, 원하시면<br>홈페이지 주소를 받습니다.</p>
       <form class="res in" action="javascript:void(0)" novalidate style="--i:2">
-        <label for="mail-end">메일 주소</label>
+        <label for="url-end">홈페이지 주소 <span class="soft">(선택)</span></label><input class="url" id="url-end" name="url" type="text" inputmode="url" autocomplete="url" placeholder="https://" aria-describedby="hint-end"><p class="hint soft" id="hint-end">넣으시면 첫 화면을 보고 한 줄 평을 메일로 보내 드립니다.</p><label for="mail-end">메일 주소</label>
         <div class="f"><input id="mail-end" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="st-end"><button class="btn" type="submit">사전 예약 <i aria-hidden="true">→</i></button></div>
         <p class="st soft" id="st-end" role="status"><noscript>스크립트가 꺼져 있어 지금은 받을 수 없습니다.</noscript></p>
       </form>
